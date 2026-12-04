@@ -2,8 +2,6 @@
 
 Backend engineer working on payments for 7+ years: ledgers, balances, billing, payouts, idempotency, and reconciliation.
 
-[![My Skills](https://skillicons.dev/icons?i=gcp,kubernetes,go,java,spring,kafka,redis,cassandra)](https://skillicons.dev)
-
 ## Writing
 ### **Designing a Zero Downtime Migration Solution with Strong Data Consistency (Nov 2024)**
 
