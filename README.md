@@ -3,7 +3,7 @@
 Backend engineer working on payments for 7+ years: ledgers, balances, billing, payouts, idempotency, and reconciliation.
 
 ## Writing
-- [Designing a Zero Downtime Migration Solution with Strong Data Consistency](https://engineering.mercari.com/en/blog/entry/20241113-designing-a-zero-downtime-migration-solution-with-strong-data-consistency-part-i/) (Nov 2024)
+[Designing a Zero Downtime Migration Solution with Strong Data Consistency](https://engineering.mercari.com/en/blog/entry/20241113-designing-a-zero-downtime-migration-solution-with-strong-data-consistency-part-i/) (Nov 2024)
 
 ## LeetCode
 <a href="https://leetcode.com/u/rrrrayyyy/" target="_blank">
